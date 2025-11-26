@@ -1,0 +1,15 @@
+[general]
+#    _     __ _       _   
+#   / \   / _| | __ _| |_ 
+#  / _ \ | |_| |/ _` | __|
+# / ___ \|  _| | (_| | |_ 
+#/_/   \_\_| |_|\__,_|\__|
+
+# General configuration file for the alacritty terminal emulator
+
+import = [
+	"~/.config/alacritty/environment.toml",
+	"~/.config/alacritty/window.toml",
+	"~/.config/alacritty/font.toml",
+	"~/.config/alacritty/colorschemes/catppuccin/macchiato.toml"
+]

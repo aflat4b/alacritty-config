@@ -1,0 +1,13 @@
+#    _     __ _       _   
+#   / \   / _| | __ _| |_ 
+#  / _ \ | |_| |/ _` | __|
+# / ___ \|  _| | (_| | |_ 
+#/_/   \_\_| |_|\__,_|\__|
+
+[window]
+decorations = "Full"
+opacity = 0.9
+startup_mode = "Windowed"
+title = "Aflat 's terminal"
+dynamic_title = true
+                         

@@ -1,0 +1,26 @@
+#    _     __ _       _   
+#   / \   / _| | __ _| |_ 
+#  / _ \ | |_| |/ _` | __|
+# / ___ \|  _| | (_| | |_ 
+#/_/   \_\_| |_|\__,_|\__|
+
+# This file contains the font configuration for Alacritty
+
+[font]
+size = 12
+
+[font.normal]
+family = "Mononoki Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "Mononoki Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "Mononoki Nerd Font"
+style = "Italic"
+
+[font.bold_italic]
+family = "Mononoki Nerd Font"
+style = "Bold Italic"
